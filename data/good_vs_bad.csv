@@ -1,0 +1,3 @@
+LoanType,Applications,Funded,Received,PctOfApplications,ReceivedToFunded
+Bad Loan,5333,65532225,37284763,13.82,56.9
+Good Loan,33243,370224850,435786170,86.18,117.7

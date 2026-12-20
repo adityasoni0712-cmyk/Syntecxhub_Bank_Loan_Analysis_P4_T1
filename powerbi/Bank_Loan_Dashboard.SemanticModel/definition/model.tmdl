@@ -1,0 +1,6 @@
+model Model
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+
+ref table Loans
+ref table 'Measure Selector'

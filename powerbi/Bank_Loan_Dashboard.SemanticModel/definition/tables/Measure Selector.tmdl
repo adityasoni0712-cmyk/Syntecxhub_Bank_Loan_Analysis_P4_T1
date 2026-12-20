@@ -1,0 +1,26 @@
+table 'Measure Selector'
+	lineageTag: abb3026a-f140-452c-a929-2093f04c2b13
+
+	column Measure
+		dataType: string
+		sortByColumn: Order
+		lineageTag: 7060461d-5d92-46e2-9115-8c34eb8dd2f9
+		summarizeBy: none
+		sourceColumn: Measure
+
+	column Order
+		dataType: int64
+		lineageTag: e3a82b92-d57b-435e-b8ae-50b6efdbeb4d
+		summarizeBy: none
+		sourceColumn: Order
+
+	partition 'Measure Selector' = m
+		mode: import
+		source =
+				let
+				    Source = #table({"Measure", "Order"}, {{"Total Loan Applications", 1}, {"Total Funded Amount", 2}, {"Total Amount Received", 3}}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Measure", type text}, {"Order", Int64.Type}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

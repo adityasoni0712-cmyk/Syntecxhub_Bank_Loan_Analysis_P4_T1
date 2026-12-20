@@ -1,0 +1,492 @@
+{
+  "total": {
+    "applications": 38576.0,
+    "funded": 435757075.0,
+    "received": 473070933.0,
+    "int_rate": 12.048831397760267,
+    "dti": 13.327433119037742
+  },
+  "mtd": {
+    "applications": 4314.0,
+    "funded": 53981425.0,
+    "received": 58074380.0,
+    "int_rate": 12.356040797403804,
+    "dti": 13.665537783959206
+  },
+  "mom": {
+    "applications": 6.91449814126394,
+    "funded": 13.038682478681473,
+    "received": 15.842865329810104,
+    "int_rate": 3.4695455344023114,
+    "dti": 2.727290602196885
+  },
+  "good_bad": {
+    "Bad Loan": {
+      "Applications": 5333,
+      "Funded": 65532225,
+      "Received": 37284763,
+      "PctOfApplications": 13.82,
+      "ReceivedToFunded": 56.9
+    },
+    "Good Loan": {
+      "Applications": 33243,
+      "Funded": 370224850,
+      "Received": 435786170,
+      "PctOfApplications": 86.18,
+      "ReceivedToFunded": 117.7
+    }
+  },
+  "status": {
+    "Charged Off": {
+      "Applications": 5333,
+      "Funded": 65532225,
+      "Received": 37284763,
+      "AvgIntRate": 0.1388,
+      "AvgDTI": 0.14,
+      "ReceivedToFunded": 56.9
+    },
+    "Current": {
+      "Applications": 1098,
+      "Funded": 18866500,
+      "Received": 24199914,
+      "AvgIntRate": 0.151,
+      "AvgDTI": 0.1472,
+      "ReceivedToFunded": 128.3
+    },
+    "Fully Paid": {
+      "Applications": 32145,
+      "Funded": 351358350,
+      "Received": 411586256,
+      "AvgIntRate": 0.1164,
+      "AvgDTI": 0.1317,
+      "ReceivedToFunded": 117.1
+    }
+  },
+  "bad_rate_overall": 13.82,
+  "grade": {
+    "A": {
+      "Applications": 9689,
+      "BadLoanRate": 5.7
+    },
+    "B": {
+      "Applications": 11674,
+      "BadLoanRate": 11.5
+    },
+    "C": {
+      "Applications": 7904,
+      "BadLoanRate": 16.0
+    },
+    "D": {
+      "Applications": 5182,
+      "BadLoanRate": 20.7
+    },
+    "E": {
+      "Applications": 2786,
+      "BadLoanRate": 24.8
+    },
+    "F": {
+      "Applications": 1028,
+      "BadLoanRate": 30.3
+    },
+    "G": {
+      "Applications": 313,
+      "BadLoanRate": 31.3
+    }
+  },
+  "dti": {
+    "<8%": {
+      "Applications": 9303,
+      "BadLoanRate": 11.7
+    },
+    "8-12%": {
+      "Applications": 7243,
+      "BadLoanRate": 12.7
+    },
+    "12-16%": {
+      "Applications": 7802,
+      "BadLoanRate": 14.3
+    },
+    "16-20%": {
+      "Applications": 6959,
+      "BadLoanRate": 15.4
+    },
+    "20%+": {
+      "Applications": 7269,
+      "BadLoanRate": 15.6
+    }
+  },
+  "rate_band": {
+    "<8%": {
+      "Applications": 7873,
+      "BadLoanRate": 5.0
+    },
+    "8-11%": {
+      "Applications": 8007,
+      "BadLoanRate": 9.8
+    },
+    "11-14%": {
+      "Applications": 11690,
+      "BadLoanRate": 14.4
+    },
+    "14-17%": {
+      "Applications": 7167,
+      "BadLoanRate": 19.6
+    },
+    "17%+": {
+      "Applications": 3839,
+      "BadLoanRate": 27.6
+    }
+  },
+  "income": {
+    "<40K": {
+      "Applications": 9274,
+      "BadLoanRate": 17.1
+    },
+    "40-60K": {
+      "Applications": 11310,
+      "BadLoanRate": 14.7
+    },
+    "60-80K": {
+      "Applications": 7727,
+      "BadLoanRate": 12.8
+    },
+    "80-120K": {
+      "Applications": 7015,
+      "BadLoanRate": 10.8
+    },
+    "120K+": {
+      "Applications": 3250,
+      "BadLoanRate": 10.6
+    }
+  },
+  "term": {
+    "36 months": {
+      "Applications": 28237,
+      "Funded": 273041225,
+      "BadLoanRate": 10.7
+    },
+    "60 months": {
+      "Applications": 10339,
+      "Funded": 162715850,
+      "BadLoanRate": 22.3
+    }
+  },
+  "verification": {
+    "Not Verified": {
+      "Applications": 16464,
+      "BadLoanRate": 12.2
+    },
+    "Source Verified": {
+      "Applications": 9777,
+      "BadLoanRate": 14.1
+    },
+    "Verified": {
+      "Applications": 12335,
+      "BadLoanRate": 15.7
+    }
+  },
+  "loan_size": {
+    "<5K": {
+      "Applications": 9113,
+      "BadLoanRate": 13.0
+    },
+    "5-10K": {
+      "Applications": 12578,
+      "BadLoanRate": 12.4
+    },
+    "10-15K": {
+      "Applications": 7842,
+      "BadLoanRate": 13.0
+    },
+    "15-20K": {
+      "Applications": 4507,
+      "BadLoanRate": 16.2
+    },
+    "20K+": {
+      "Applications": 4536,
+      "BadLoanRate": 18.5
+    }
+  },
+  "home": {
+    "RENT": {
+      "Applications": 18439,
+      "Funded": 185768475,
+      "BadLoanRate": 14.6
+    },
+    "MORTGAGE": {
+      "Applications": 17198,
+      "Funded": 219329150,
+      "BadLoanRate": 13.0
+    },
+    "OWN": {
+      "Applications": 2838,
+      "Funded": 29597675,
+      "BadLoanRate": 14.0
+    },
+    "OTHER": {
+      "Applications": 98,
+      "Funded": 1044975,
+      "BadLoanRate": 18.4
+    },
+    "NONE": {
+      "Applications": 3,
+      "Funded": 16800,
+      "BadLoanRate": 0.0
+    }
+  },
+  "purpose": {
+    "Debt Consolidation": {
+      "Applications": 18214,
+      "Funded": 232459675,
+      "BadLoanRate": 14.6
+    },
+    "Credit Card": {
+      "Applications": 4998,
+      "Funded": 58885175,
+      "BadLoanRate": 10.2
+    },
+    "Home Improvement": {
+      "Applications": 2876,
+      "Funded": 33350775,
+      "BadLoanRate": 11.4
+    },
+    "Other": {
+      "Applications": 3824,
+      "Funded": 31155750,
+      "BadLoanRate": 15.4
+    },
+    "Small Business": {
+      "Applications": 1776,
+      "Funded": 24123100,
+      "BadLoanRate": 25.6
+    },
+    "Major Purchase": {
+      "Applications": 2110,
+      "Funded": 17251600,
+      "BadLoanRate": 9.8
+    },
+    "Car": {
+      "Applications": 1497,
+      "Funded": 10223575,
+      "BadLoanRate": 10.4
+    },
+    "Wedding": {
+      "Applications": 928,
+      "Funded": 9225800,
+      "BadLoanRate": 9.3
+    },
+    "Medical": {
+      "Applications": 667,
+      "Funded": 5533225,
+      "BadLoanRate": 15.0
+    },
+    "House": {
+      "Applications": 366,
+      "Funded": 4824925,
+      "BadLoanRate": 15.6
+    },
+    "Moving": {
+      "Applications": 559,
+      "Funded": 3748125,
+      "BadLoanRate": 15.0
+    },
+    "Educational": {
+      "Applications": 315,
+      "Funded": 2161650,
+      "BadLoanRate": 15.9
+    },
+    "Vacation": {
+      "Applications": 352,
+      "Funded": 1967950,
+      "BadLoanRate": 14.2
+    },
+    "Renewable Energy": {
+      "Applications": 94,
+      "Funded": 845750,
+      "BadLoanRate": 18.1
+    }
+  },
+  "state_top": {
+    "CA": {
+      "Applications": 6894,
+      "Funded": 78484125,
+      "BadLoanRate": 15.3
+    },
+    "NY": {
+      "Applications": 3701,
+      "Funded": 42077050,
+      "BadLoanRate": 12.6
+    },
+    "TX": {
+      "Applications": 2664,
+      "Funded": 31236650,
+      "BadLoanRate": 11.3
+    },
+    "FL": {
+      "Applications": 2773,
+      "Funded": 30046125,
+      "BadLoanRate": 17.3
+    },
+    "NJ": {
+      "Applications": 1822,
+      "Funded": 21657475,
+      "BadLoanRate": 15.0
+    },
+    "IL": {
+      "Applications": 1486,
+      "Funded": 17124225,
+      "BadLoanRate": 12.9
+    },
+    "VA": {
+      "Applications": 1375,
+      "Funded": 15982650,
+      "BadLoanRate": 12.4
+    },
+    "PA": {
+      "Applications": 1482,
+      "Funded": 15826525,
+      "BadLoanRate": 11.4
+    },
+    "GA": {
+      "Applications": 1355,
+      "Funded": 15480325,
+      "BadLoanRate": 15.3
+    },
+    "MA": {
+      "Applications": 1310,
+      "Funded": 15051000,
+      "BadLoanRate": 11.5
+    }
+  },
+  "emp": {
+    "< 1 year": {
+      "Applications": 4575,
+      "Funded": 44210625,
+      "BadLoanRate": 13.8
+    },
+    "1 year": {
+      "Applications": 3229,
+      "Funded": 32883125,
+      "BadLoanRate": 13.8
+    },
+    "2 years": {
+      "Applications": 4382,
+      "Funded": 44967975,
+      "BadLoanRate": 12.8
+    },
+    "3 years": {
+      "Applications": 4088,
+      "Funded": 43937850,
+      "BadLoanRate": 13.4
+    },
+    "4 years": {
+      "Applications": 3428,
+      "Funded": 37600375,
+      "BadLoanRate": 13.2
+    },
+    "5 years": {
+      "Applications": 3273,
+      "Funded": 36973625,
+      "BadLoanRate": 13.7
+    },
+    "6 years": {
+      "Applications": 2228,
+      "Funded": 25612650,
+      "BadLoanRate": 13.7
+    },
+    "7 years": {
+      "Applications": 1772,
+      "Funded": 20811725,
+      "BadLoanRate": 14.8
+    },
+    "8 years": {
+      "Applications": 1476,
+      "Funded": 17558950,
+      "BadLoanRate": 13.6
+    },
+    "9 years": {
+      "Applications": 1255,
+      "Funded": 15084225,
+      "BadLoanRate": 12.4
+    },
+    "10+ years": {
+      "Applications": 8870,
+      "Funded": 116115950,
+      "BadLoanRate": 14.9
+    }
+  },
+  "monthly": {
+    "Jan": {
+      "Applications": 2332,
+      "Funded": 25031650,
+      "Received": 27578836
+    },
+    "Feb": {
+      "Applications": 2279,
+      "Funded": 24647825,
+      "Received": 27717745
+    },
+    "Mar": {
+      "Applications": 2627,
+      "Funded": 28875700,
+      "Received": 32264400
+    },
+    "Apr": {
+      "Applications": 2755,
+      "Funded": 29800800,
+      "Received": 32495533
+    },
+    "May": {
+      "Applications": 2911,
+      "Funded": 31738350,
+      "Received": 33750523
+    },
+    "Jun": {
+      "Applications": 3184,
+      "Funded": 34161475,
+      "Received": 36164533
+    },
+    "Jul": {
+      "Applications": 3366,
+      "Funded": 35813900,
+      "Received": 38827220
+    },
+    "Aug": {
+      "Applications": 3441,
+      "Funded": 38149600,
+      "Received": 42682218
+    },
+    "Sep": {
+      "Applications": 3536,
+      "Funded": 40907725,
+      "Received": 43983948
+    },
+    "Oct": {
+      "Applications": 3796,
+      "Funded": 44893800,
+      "Received": 49399567
+    },
+    "Nov": {
+      "Applications": 4035,
+      "Funded": 47754825,
+      "Received": 50132030
+    },
+    "Dec": {
+      "Applications": 4314,
+      "Funded": 53981425,
+      "Received": 58074380
+    }
+  },
+  "corr": {
+    "annual_income": -0.038,
+    "total_acc": -0.02,
+    "EmpSort": 0.013,
+    "installment": 0.027,
+    "dti": 0.041,
+    "loan_amount": 0.053,
+    "TermMonths": 0.149,
+    "int_rate": 0.197
+  },
+  "latest_month": "Dec 2021 (to 12 Dec)",
+  "states": 50
+}
